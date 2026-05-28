@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>La Suisse et ses 26 cantons – Histoire & anecdotes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-alt: #020617;
+      --card: #020617;
+      --accent: #22c55e;
+      --accent-soft: rgba(34,197,94,0.12);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #1f2937;
+      --shadow-soft: 0 18px 45px rgba(15,23,42,0.65);
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                   "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0, #020617 45%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px 64px;
+    }
+
+    .shell {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 32px;
+      padding: 24px 20px;
+      border-radius: 24px;
+      background: radial-gradient(circle at top left, #22c55e22 0, #020617 55%, #000 100%);
+      border: 1px solid rgba(148,163,184,0.25);
+      box-shadow: var(--shadow-soft);
+      position: sticky;
+      top: 16px;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+    }
+
+    header h1 {
+      font-size: clamp(1.9rem, 3vw, 2.4rem);
+      letter-spacing: 0.03em;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 640px;
+    }
+
+    .tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(15,23,42,0.9);
+      border: 1px solid rgba(148,163,184,0.4);
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-bottom: 10px;
+    }
+
+    .tagline span.dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(34,197,94,0.9);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        position: static;
+      }
+      .layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    nav {
+      padding: 16px 14px;
+      border-radius: 18px;
+      background: rgba(15,23,42,0.96);
+      border: 1px solid rgba(31,41,55,0.9);
+      box-shadow: 0 16px 40px rgba(15,23,42,0.9);
+      max-height: 70vh;
+      overflow: auto;
+    }
+
+    nav h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .nav-group-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #6b7280;
+      margin: 12px 0 4px;
+    }
+
+    .nav-list {
+      list-style: none;
+      font-size: 0.9rem;
+    }
+
+    .nav-list li a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 9px;
+      border-radius: 999px;
+      color: var(--muted);
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: all 0.16s ease-out;
+    }
+
+    .nav-list li a span.code {
+      font-size: 0.75rem;
+      opacity: 0.7;
+    }
+
+    .nav-list li a:hover {
+      color: var(--text);
+      border-color: rgba(148,163,184,0.6);
+      background: radial-gradient(circle at left, #22c55e18 0, #020617 55%);
+      transform: translateY(-1px);
+    }
+
+    main {
+      padding: 4px;
+    }
+
+    .intro-card {
+      margin-bottom: 18px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(15,23,42,0.96);
+      border: 1px solid rgba(31,41,55,0.9);
+      box-shadow: 0 16px 40px rgba(15,23,42,0.9);
+      font-size: 0.95rem;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 800px) {
+      .intro-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.5);
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-right: 6px;
+      margin-bottom: 4px;
+    }
+
+    .pill strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .map-placeholder {
+      border-radius: 16px;
+      border: 1px dashed rgba(55,65,81,0.9);
+      padding: 10px 12px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: radial-gradient(circle at top, #22c55e10 0, #020617 60%);
+    }
+
+    .map-placeholder span {
+      display: block;
+      font-size: 0.75rem;
+      opacity: 0.8;
+      margin-top: 4px;
+    }
+
+    section.canton {
+      margin-bottom: 18px;
+      padding: 16px 18px 14px;
+      border-radius: var(--radius-lg);
+      background: rgba(15,23,42,0.96);
+      border: 1px solid rgba(31,41,55,0.9);
+      box-shadow: 0 16px 40px rgba(15,23,42,0.9);
+      scroll-margin-top: 90px;
+    }
+
+    .canton-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .canton-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .canton-title h2 {
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .canton-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      border: 1px solid rgba(55,65,81,0.9);
+      color: var(--muted);
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 10px rgba(34,197,94,0.9);
+    }
+
+    .canton-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: 12px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 800px) {
+      .canton-body {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .canton-block h3 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .canton-block p {
+      margin-bottom: 4px;
+    }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .fact {
+      padding: 6px 8px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      border: 1px solid rgba(31,41,55,0.9);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    footer {
+      margin-top: 26px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="tagline">
+      <span class="dot"></span>
+      <span>Atlas narratif des 26 cantons suisses</span>
+    </div>
+    <h1>La Suisse, canton par canton</h1>
+    <p>
+      Une page pour explorer les 26 cantons de la Confédération helvétique : histoire, identité,
+      anecdotes et petites particularités locales.
+    </p>
+    <div class="layout">
+      <nav>
+        <h2>Cantons</h2>
+
+        <div class="nav-group-title">Romandie</div>
+        <ul class="nav-list">
+          <li><a href="#ge">Genève <span class="code">GE</span></a></li>
+          <li><a href="#vd">Vaud <span class="code">VD</span></a></li>
+          <li><a href="#vs">Valais <span class="code">VS</span></a></li>
+          <li><a href="#fr">Fribourg <span class="code">FR</span></a></li>
+          <li><a href="#ne">Neuchâtel <span class="code">NE</span></a></li>
+          <li><a href="#ju">Jura <span class="code">JU</span></a></li>
+        </ul>
+
+        <div class="nav-group-title">Plateau & Mittelland</div>
+        <ul class="nav-list">
+          <li><a href="#zh">Zürich <span class="code">ZH</span></a></li>
+          <li><a href="#be">Berne <span class="code">BE</span></a></li>
+          <li><a href="#lu">Lucerne <span class="code">LU</span></a></li>
+          <li><a href="#ag">Argovie <span class="code">AG</span></a></li>
+          <li><a href="#so">Soleure <span class="code">SO</span></a></li>
+          <li><a href="#zg">Zoug <span class="code">ZG</span></a></li>
+          <li><a href="#sh">Schaffhouse <span class="code">SH</span></a></li>
+          <li><a href="#tg">Thurgovie <span class="code">TG</span></a></li>
+        </ul>
+
+        <div class="nav-group-title">Suisse centrale</div>
+        <ul class="nav-list">
+          <li><a href="#ur">Uri <span class="code">UR</span></a></li>
+          <li><a href="#sz">Schwyz <span class="code">SZ</span></a></li>
+          <li><a href="#ow">Obwald <span class="code">OW</span></a></li>
+          <li><a href="#nw">Nidwald <span class="code">NW</span></a></li>
+          <li><a href="#gl">Glaris <span class="code">GL</span></a></li>
+        </ul>
+
+        <div class="nav-group-title">Nord‑Ouest & Bâle</div>
+        <ul class="nav-list">
+          <li><a href="#bs">Bâle‑Ville <span class="code">BS</span></a></li>
+          <li><a href="#bl">Bâle‑Campagne <span class="code">BL</span></a></li>
+        </ul>
+
+        <div class="nav-group-title">Suisse orientale</div>
+        <ul class="nav-list">
+          <li><a href="#sg">Saint‑Gall <span class="code">SG</span></a></li>
+          <li><a href="#ar">Appenzell Rhodes‑Extérieures <span class="code">AR</span></a></li>
+          <li><a href="#ai">Appenzell Rhodes‑Intérieures <span class="code">AI</span></a></li>
+          <li><a href="#gr">Grisons <span class="code">GR</span></a></li>
+        </ul>
+
+        <div class="nav-group-title">Sud & Tessin</div>
+        <ul class="nav-list">
+          <li><a href="#ti">Tessin <span class="code">TI</span></a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <div class="intro-card">
+          <div class="intro-grid">
+            <div>
+              <p>
+                La Suisse est une confédération de <strong>26 cantons</strong>, chacun avec sa propre
+                constitution, ses institutions et une identité très marquée. Historiquement, ces cantons
+                étaient des États presque souverains, liés par des alliances successives depuis le
+                Moyen Âge, avant la création de l’État fédéral moderne en 1848.
+              </p>
+              <p>
+                Ce site présente chaque canton avec : un <strong>résumé historique</strong>, une
+                <strong>anecdote</strong> ou particularité, et quelques <strong>faits clés</strong>
+                (langue, capitale, région). C’est une base que tu peux enrichir avec des images, cartes
+                interactives ou liens officiels.
+              </p>
+              <div style="margin-top:6px;">
+                <span class="pill"><strong>26</strong> cantons</span>
+                <span class="pill"><strong>4</strong> langues nationales</span>
+                <span class="pill"><strong>1291 →</strong> aujourd’hui</span>
+              </div>
+            </div>
+            <div class="map-placeholder">
+              Carte interactive à ajouter ici (par ex. Leaflet ou une image SVG cliquable).
+              <span>Astuce : colorer les cantons par région linguistique ou date d’entrée dans la Confédération.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROMANDIE -->
+
+        <section id="ge" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Genève</h2>
+              <span class="canton-meta">Capitale : Genève · Langue : français · Région : Romandie</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Cité internationale & Réforme</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Ancienne cité épiscopale puis république indépendante, Genève devient un centre majeur
+                de la Réforme au XVI<sup>e</sup> siècle avec Calvin. Elle n’entre dans la Confédération
+                qu’en 1815, après avoir longtemps été une ville‑État tournée vers le commerce et la
+                finance. Aujourd’hui, c’est un pôle diplomatique mondial, siège de nombreuses
+                organisations internationales.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La fête de l’Escalade commémore la tentative d’assaut des troupes savoyardes en 1602 :
+                la légende veut qu’une habitante ait renversé une marmite de soupe brûlante sur les
+                assaillants. D’où le fameux « marmite en chocolat » qu’on casse en décembre.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Entrée dans la Confédération</strong>
+                  1815, avec Neuchâtel et le Valais.
+                </div>
+                <div class="fact">
+                  <strong>Particularité</strong>
+                  Plus de 40 % de la population est de nationalité étrangère.
+                </div>
+                <div class="fact">
+                  <strong>Symbole</strong>
+                  L’aigle impérial et la clé, rappel de son passé de ville libre et épiscopale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="vd" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Vaud</h2>
+              <span class="canton-meta">Capitale : Lausanne · Langue : français · Région : Romandie</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> « Liberté et Patrie »</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Longtemps sous domination bernoise, le Pays de Vaud se libère lors de la Révolution
+                vaudoise de 1798 et devient un canton à part entière en 1803. Le XIX<sup>e</sup> siècle
+                voit l’essor de Lausanne comme centre universitaire et politique, et la Riviera vaudoise
+                devient une destination touristique prisée.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La devise « Liberté et Patrie » vient directement de la rupture avec Berne : elle est
+                encore inscrite sur le drapeau cantonal, moitié vert moitié blanc, symbole de cette
+                identité proprement vaudoise.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Vignobles</strong>
+                  Lavaux, inscrit au patrimoine mondial de l’UNESCO, domine le Léman en terrasses.
+                </div>
+                <div class="fact">
+                  <strong>Institutions</strong>
+                  Siège du CIO à Lausanne, capitale olympique.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Français, avec un fort usage des patois romands dans l’histoire rurale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="vs" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Valais</h2>
+              <span class="canton-meta">Capitale : Sion · Langues : français, allemand · Région : Alpes</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Canton alpin bilingue</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Le Valais suit le Rhône des glaciers jusqu’au Léman. Anciennement principauté
+                épiscopale, il devient République indépendante puis canton suisse en 1815. Sa position
+                alpine en fait un territoire stratégique, longtemps difficile d’accès, aujourd’hui
+                célèbre pour ses barrages, ses stations de ski et ses vignobles en terrasses.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le Valais est l’un des rares cantons où l’on trouve encore des villages germanophones
+                isolés dans un environnement majoritairement francophone, comme à Loèche ou dans le Haut‑Valais.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Sommet emblématique</strong>
+                  Le Cervin, l’une des montagnes les plus célèbres du monde.
+                </div>
+                <div class="fact">
+                  <strong>Énergie</strong>
+                  Canton clé pour l’hydroélectricité suisse.
+                </div>
+                <div class="fact">
+                  <strong>Langues</strong>
+                  Bilingue : français à l’ouest, allemand à l’est.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="fr" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Fribourg</h2>
+              <span class="canton-meta">Capitale : Fribourg · Langues : français, allemand · Région : Romandie</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Pont entre Suisse romande et alémanique</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Fondée au XII<sup>e</sup> siècle, la ville de Fribourg rejoint la Confédération au
+                XVe siècle. Le canton est historiquement catholique et rural, avec une forte tradition
+                de corporations et de couvents. Sa position linguistique en fait un canton de transition
+                entre mondes francophone et germanophone.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La ville de Fribourg est célèbre pour ses ponts : du pont de Zaehringen au pont de la
+                Poya, elle symbolise littéralement le lien entre les deux rives… et entre deux cultures.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Spécialité</strong>
+                  Fondue moitié‑moitié (Gruyère et Vacherin fribourgeois).
+                </div>
+                <div class="fact">
+                  <strong>Langues</strong>
+                  Bilingue, avec une frontière linguistique interne très marquée.
+                </div>
+                <div class="fact">
+                  <strong>Religion</strong>
+                  Tradition catholique forte, visible dans l’architecture et les fêtes.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ne" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Neuchâtel</h2>
+              <span class="canton-meta">Capitale : Neuchâtel · Langue : français · Région : Arc jurassien</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Horlogerie & République tardive</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Longtemps principauté liée à la Prusse, Neuchâtel est le seul canton à avoir été à la
+                fois monarchie et membre de la Confédération. Après la révolution neuchâteloise de 1848,
+                il devient définitivement république et canton suisse. L’Arc jurassien y développe une
+                horlogerie de précision mondialement connue.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le lac de Neuchâtel est entièrement situé en Suisse, mais touche trois cantons :
+                Neuchâtel, Vaud et Fribourg. Les automates neuchâtelois du XVIII<sup>e</sup> siècle
+                ont fasciné l’Europe entière.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Spécialité</strong>
+                  L’absinthe, longtemps clandestine, originaire du Val‑de‑Travers.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Horlogerie, microtechnique, recherche (EPFL campus, université).
+                </div>
+                <div class="fact">
+                  <strong>Particularité politique</strong>
+                  Dernier canton à abolir la monarchie (XIX<sup>e</sup> siècle).
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ju" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Jura</h2>
+              <span class="canton-meta">Capitale : Delémont · Langue : français · Région : Jura</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Plus jeune canton suisse</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Le Jura est le plus jeune canton : il se sépare du canton de Berne en 1979, après un
+                long conflit politique et identitaire. Majoritairement francophone et catholique, il
+                revendiquait une autonomie face à un canton bernois plus germanophone et protestant.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le drapeau jurassien, rouge et blanc avec une crosse épiscopale, est devenu un symbole
+                fort de la lutte pour l’autodétermination. La question jurassienne a marqué la politique
+                suisse du XX<sup>e</sup> siècle.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Création</strong>
+                  1979, 23<sup>e</sup> canton, puis reconnu parmi les 26 dans la constitution de 1999.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Horlogerie, industrie de précision, agriculture.
+                </div>
+                <div class="fact">
+                  <strong>Identité</strong>
+                  Fort sentiment régional, fêtes et symboles très présents.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PLATEAU & MITTELLAND -->
+
+        <section id="zh" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Zürich</h2>
+              <span class="canton-meta">Capitale : Zürich · Langue : allemand · Région : Plateau</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Métropole financière</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Ancienne cité romaine puis ville impériale, Zürich rejoint la Confédération au XIV<sup>e</sup>
+                siècle. Elle devient un centre de la Réforme avec Zwingli, puis un moteur économique
+                grâce au textile, à la banque et aux assurances. Aujourd’hui, c’est le canton le plus
+                peuplé et l’un des plus riches du pays.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le lac de Zürich a longtemps servi de voie de transport pour les marchandises ; les
+                « Zürichsee‑Schiffe » restent un symbole de la qualité de vie locale.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Population</strong>
+                  Environ 1,5 million d’habitants, canton le plus peuplé.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Finance, technologie, universités (ETH Zürich, université de Zürich).
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Allemand standard, mais usage quotidien du dialecte zurichois.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="be" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Berne</h2>
+              <span class="canton-meta">Capitale : Berne · Langues : allemand, français · Région : Plateau / Alpes</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Ville fédérale & canton bilingue</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Berne, fondée au XII<sup>e</sup> siècle, devient rapidement une puissance régionale et
+                rejoint la Confédération au Moyen Âge. La ville de Berne est aujourd’hui siège des
+                autorités fédérales (mais pas officiellement « capitale » dans la constitution). Le
+                canton s’étend des plaines du Mittelland aux Alpes bernoises.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La légende veut que Berne tire son nom de l’ours (« Bär » en allemand). Des ours sont
+                encore entretenus dans la fosse aux ours, devenue parc moderne.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Langues</strong>
+                  Allemand majoritaire, minorité francophone dans le Jura bernois.
+                </div>
+                <div class="fact">
+                  <strong>Rôle fédéral</strong>
+                  Siège du Parlement et du Conseil fédéral.
+                </div>
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Des collines du Seeland aux sommets de l’Eiger, Mönch et Jungfrau.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="lu" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Lucerne</h2>
+              <span class="canton-meta">Capitale : Lucerne · Langue : allemand · Région : Suisse centrale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Porte de la Suisse centrale</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Lucerne rejoint la Confédération au XIV<sup>e</sup> siècle, aux côtés d’Uri, Schwyz et
+                Unterwald. Ville catholique, elle joue un rôle important dans les alliances
+                confessionnelles. Son lac et ses montagnes en font un haut lieu du tourisme dès le
+                XIX<sup>e</sup> siècle.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le pont de la Chapelle, avec sa tour d’eau, est l’un des monuments les plus photographiés
+                de Suisse. Il a partiellement brûlé en 1993, puis été reconstruit.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Tourisme</strong>
+                  Point de départ pour le Pilatus et le Rigi.
+                </div>
+                <div class="fact">
+                  <strong>Culture</strong>
+                  Festival de musique classique de Lucerne.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte lucernois très marqué dans la région.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ag" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Argovie</h2>
+              <span class="canton-meta">Capitale : Aarau · Langue : allemand · Région : Plateau</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Canton des rivières</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Située le long de l’Aar, l’Argovie est longtemps une zone disputée entre les Habsbourg
+                et les cantons suisses. Elle devient canton en 1803, lors de l’Acte de Médiation. Sa
+                position centrale en fait un carrefour industriel et énergétique.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Aarau a brièvement été capitale de la Suisse en 1798, pendant la République helvétique,
+                avant que le centre politique ne se fixe à Berne.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Énergie</strong>
+                  Plusieurs centrales nucléaires et hydroélectriques importantes.
+                </div>
+                <div class="fact">
+                  <strong>Rivières</strong>
+                  Aar, Reuss et Limmat se rejoignent près de Brugg.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Industrie, logistique, pendularité vers Zürich et Bâle.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="so" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Soleure</h2>
+              <span class="canton-meta">Capitale : Soleure · Langue : allemand · Région : Plateau</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Ville baroque</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Soleure rejoint la Confédération au XVe siècle. La ville devient un centre diplomatique
+                important, accueillant les ambassadeurs de France auprès des cantons suisses. Son
+                architecture baroque témoigne de cette période de prospérité.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le chiffre 11 est omniprésent à Soleure : 11 églises, 11 fontaines, 11 tours… une
+                symbolique qui nourrit les légendes locales.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Patrimoine</strong>
+                  Vieille ville baroque très bien conservée.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Industrie, services, pendularité vers Bâle et Berne.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte soleurois, proche des parlers bernois.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="zg" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Zoug</h2>
+              <span class="canton-meta">Capitale : Zoug · Langue : allemand · Région : Suisse centrale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Petit canton, grande fiscalité</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Zoug rejoint la Confédération au Moyen Âge. Longtemps rural, le canton se transforme
+                au XX<sup>e</sup> siècle en pôle économique grâce à une fiscalité attractive qui attire
+                entreprises et sièges internationaux.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le canton est connu pour sa « Zuger Kirschtorte », une tarte aux cerises et au kirsch,
+                emblématique de la région.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Fiscalité</strong>
+                  L’un des cantons à l’imposition la plus basse.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Sièges d’entreprises, finance, matières premières.
+                </div>
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Lac de Zoug, vue sur le Rigi et le Pilatus.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sh" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Schaffhouse</h2>
+              <span class="canton-meta">Capitale : Schaffhouse · Langue : allemand · Région : Nord‑Est</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Rhin & chutes du Rhin</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Situé sur le Rhin, Schaffhouse est une ville de commerce et de transit. Le canton
+                présente une forme particulière, avec des enclaves entourées par l’Allemagne. Il rejoint
+                la Confédération au XVe siècle.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Les chutes du Rhin, près de Neuhausen, sont les plus grandes chutes d’eau d’Europe en
+                débit. Un spectacle impressionnant, surtout au printemps.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Frontière</strong>
+                  Canton très imbriqué avec l’Allemagne.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Industrie, horlogerie (IWC), tourisme.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte alémanique du nord‑est.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="tg" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Thurgovie</h2>
+              <span class="canton-meta">Capitale : Frauenfeld · Langue : allemand · Région : Nord‑Est</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Canton du lac de Constance</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Région longtemps sous influence des abbayes et des villes voisines, la Thurgovie devient
+                canton en 1803. Elle est marquée par l’agriculture, la viticulture et une forte
+                proximité avec le lac de Constance.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le canton est réputé pour ses vergers : pommes, poires et jus de fruits sont des
+                produits phares de la région.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Collines, vergers, rives du lac de Constance.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Agriculture, PME, pendularité vers Zürich et Saint‑Gall.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte thurgovien, proche des parlers de Suisse orientale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUISSE CENTRALE & ALPES -->
+
+        <section id="ur" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Uri</h2>
+              <span class="canton-meta">Capitale : Altdorf · Langue : allemand · Région : Suisse centrale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Canton fondateur</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Uri est l’un des trois cantons fondateurs de la Confédération (avec Schwyz et
+                Unterwald), liés par le Pacte de 1291 selon la tradition. Situé au pied du Gothard, il
+                contrôle un axe alpin majeur entre nord et sud de l’Europe.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La légende de Guillaume Tell est associée à Uri : le héros aurait refusé de saluer le
+                chapeau du bailli Gessler à Altdorf, déclenchant la révolte.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Gothard</strong>
+                  Tunnel routier et ferroviaire parmi les plus importants d’Europe.
+                </div>
+                <div class="fact">
+                  <strong>Identité</strong>
+                  Fort attachement aux mythes fondateurs suisses.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte uranais, typique de Suisse centrale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sz" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Schwyz</h2>
+              <span class="canton-meta">Capitale : Schwyz · Langue : allemand · Région : Suisse centrale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Donne son nom à la Suisse</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Schwyz est l’un des cantons fondateurs et a donné son nom à tout le pays : « Schweiz »
+                en allemand. Il joue un rôle central dans les premières alliances et les guerres
+                d’indépendance contre les Habsbourg.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le drapeau suisse, croix blanche sur fond rouge, dérive des bannières militaires des
+                cantons primitifs, dont Schwyz.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Mythes</strong>
+                  Étroitement lié aux récits fondateurs de la Confédération.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Industrie, services, tourisme (Rigi, Mythen).
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte de Suisse centrale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ow" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Obwald</h2>
+              <span class="canton-meta">Capitale : Sarnen · Langue : allemand · Région : Suisse centrale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Ancien demi‑canton</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Obwald fait partie de l’ancien Unterwald, l’un des cantons primitifs. Il est reconnu
+                comme canton à part entière dans la constitution de 1999, après avoir longtemps été
+                considéré comme demi‑canton.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La vallée de Melchsee‑Frutt et le Pilatus sont des destinations de randonnée et de ski
+                très appréciées.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Statut</strong>
+                  Ancien demi‑canton, aujourd’hui canton à part entière.
+                </div>
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Vallées alpines, lacs de montagne.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte de Suisse centrale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="nw" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Nidwald</h2>
+              <span class="canton-meta">Capitale : Stans · Langue : allemand · Région : Suisse centrale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Entre lac et montagnes</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Comme Obwald, Nidwald appartient à l’ancien Unterwald. Il participe aux alliances
+                primitives et garde une forte identité rurale et alpine.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le Bürgenstock, surplombant le lac des Quatre‑Cantons, a accueilli de nombreuses
+                personnalités internationales dans ses hôtels historiques.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Rives du lac des Quatre‑Cantons, sommets alpins.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Tourisme, PME, artisanat.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte de Suisse centrale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="gl" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Glaris</h2>
+              <span class="canton-meta">Capitale : Glaris · Langue : allemand · Région : Alpes</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Canton de montagne</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Glaris rejoint la Confédération au XIV<sup>e</sup> siècle. Canton de montagne, il vit
+                longtemps de l’agriculture alpine et du textile. Il est aussi connu pour ses formes
+                avancées de démocratie locale, avec la Landsgemeinde (assemblée en plein air).
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La Landsgemeinde de Glaris a été l’une des dernières de Suisse à être maintenue, avant
+                d’être abolie au XXI<sup>e</sup> siècle au profit du vote par urne.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Démocratie</strong>
+                  Tradition de Landsgemeinde (démocratie directe en plein air).
+                </div>
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Vallées encaissées, sommets alpins.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Industrie, énergie, tourisme.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BÂLE & NORD‑OUEST -->
+
+        <section id="bs" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Bâle‑Ville</h2>
+              <span class="canton-meta">Capitale : Bâle · Langue : allemand · Région : Nord‑Ouest</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Ville‑canton & pharma</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Bâle est une ville universitaire et commerciale majeure depuis le Moyen Âge. Située sur
+                le Rhin, à la frontière avec la France et l’Allemagne, elle devient un centre de
+                l’imprimerie et de la Réforme. Aujourd’hui, elle est au cœur de l’industrie
+                pharmaceutique mondiale.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le carnaval de Bâle, la « Basler Fasnacht », est inscrit au patrimoine culturel
+                immatériel de l’UNESCO : trois jours de musique, de lanternes et de cortèges.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Statut</strong>
+                  Ville‑canton, très densément peuplée.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Pharma, chimie, foires internationales.
+                </div>
+                <div class="fact">
+                  <strong>Culture</strong>
+                  Nombreux musées, art contemporain, architecture.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="bl" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Bâle‑Campagne</h2>
+              <span class="canton-meta">Capitale : Liestal · Langue : allemand · Région : Nord‑Ouest</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Couronne verte de Bâle</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Séparé de Bâle‑Ville au XIX<sup>e</sup> siècle après des tensions politiques, Bâle‑Campagne
+                regroupe les communes rurales et périurbaines autour de la ville. Il garde une identité
+                propre, malgré la forte intégration économique avec Bâle.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La séparation entre ville et campagne a été suffisamment conflictuelle pour que les
+                deux cantons aient chacun leur drapeau et leurs institutions.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Paysage</strong>
+                  Collines, vignobles, villages.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Industrie légère, services, pendularité vers Bâle.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte bâlois, variantes rurales.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUISSE ORIENTALE & APPENZELL -->
+
+        <section id="sg" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Saint‑Gall</h2>
+              <span class="canton-meta">Capitale : Saint‑Gall · Langue : allemand · Région : Suisse orientale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Monastère & textile</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Né autour d’un monastère fondé au VII<sup>e</sup> siècle, Saint‑Gall devient un centre
+                intellectuel et artistique majeur du Moyen Âge. Le canton moderne se forme au XIX<sup>e</sup>
+                siècle, avec une forte industrie textile.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La bibliothèque abbatiale de Saint‑Gall est l’une des plus anciennes et des plus
+                précieuses du monde, avec des manuscrits médiévaux uniques.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Patrimoine</strong>
+                  Monastère de Saint‑Gall, site UNESCO.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Textile, services, technologie.
+                </div>
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Dialecte de Suisse orientale.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ar" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Appenzell Rhodes‑Extérieures</h2>
+              <span class="canton-meta">Capitale : Herisau · Langue : allemand · Région : Suisse orientale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Ancien demi‑canton protestant</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Appenzell se scinde en Rhodes‑Intérieures (catholique) et Rhodes‑Extérieures
+                (protestant) au XVI<sup>e</sup> siècle, pour des raisons confessionnelles. Rhodes‑Extérieures
+                devient un canton à part entière dans la constitution de 1999.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Les maisons appenzelloises colorées et les paysages vallonnés sont emblématiques de la
+                région, tout comme les fromages appenzellois.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Religion</strong>
+                  Majoritairement protestant.
+                </div>
+                <div class="fact">
+                  <strong>Démocratie</strong>
+                  Tradition de Landsgemeinde jusqu’à la fin du XX<sup>e</sup> siècle.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Fromage, tourisme, PME.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ai" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Appenzell Rhodes‑Intérieures</h2>
+              <span class="canton-meta">Capitale : Appenzell · Langue : allemand · Région : Suisse orientale</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Tradition & Landsgemeinde</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Rhodes‑Intérieures, catholique, conserve longtemps des structures très traditionnelles.
+                C’est le dernier canton à accorder le droit de vote cantonal aux femmes, en 1990, après
+                une décision du Tribunal fédéral.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                La Landsgemeinde d’Appenzell, en plein air, reste l’une des images les plus fortes de
+                la démocratie directe suisse.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Population</strong>
+                  L’un des cantons les moins peuplés de Suisse.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Agriculture, fromage, tourisme.
+                </div>
+                <div class="fact">
+                  <strong>Identité</strong>
+                  Costumes traditionnels, fêtes locales très vivantes.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="gr" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Grisons</h2>
+              <span class="canton-meta">Capitale : Coire · Langues : allemand, romanche, italien · Région : Alpes</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Canton trilingue</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Les Grisons résultent de l’union de trois ligues médiévales. Le canton est officiellement
+                trilingue : allemand, romanche et italien. Il rejoint la Confédération au XIX<sup>e</sup>
+                siècle et couvre le plus grand territoire cantonal de Suisse.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Le romanche, quatrième langue nationale, est surtout parlé dans certaines vallées
+                grisonnes. Il existe plusieurs variantes écrites et orales.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Superficie</strong>
+                  Plus grand canton de Suisse.
+                </div>
+                <div class="fact">
+                  <strong>Tourisme</strong>
+                  Stations comme Davos, Saint‑Moritz, Arosa.
+                </div>
+                <div class="fact">
+                  <strong>Langues</strong>
+                  Trilingue : allemand, romanche, italien.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TESSIN -->
+
+        <section id="ti" class="canton">
+          <div class="canton-header">
+            <div class="canton-title">
+              <h2>Tessin</h2>
+              <span class="canton-meta">Capitale : Bellinzone · Langue : italien · Région : Sud</span>
+            </div>
+            <div class="badge"><span class="badge-dot"></span> Suisse italienne</div>
+          </div>
+          <div class="canton-body">
+            <div class="canton-block">
+              <h3>Histoire</h3>
+              <p>
+                Le Tessin est la principale région italophone de Suisse. Les bailliages italiens sont
+                progressivement intégrés à la Confédération, puis réunis en canton au début du
+                XIX<sup>e</sup> siècle. Sa culture est fortement marquée par l’Italie voisine, tout en
+                restant profondément suisse.
+              </p>
+              <h3>Anecdote</h3>
+              <p>
+                Les châteaux de Bellinzone, inscrits au patrimoine mondial de l’UNESCO, rappellent
+                l’importance stratégique de la région pour le contrôle des routes alpines.
+              </p>
+            </div>
+            <div class="canton-block">
+              <h3>Faits clés</h3>
+              <div class="fact-grid">
+                <div class="fact">
+                  <strong>Langue</strong>
+                  Italien, avec des dialectes locaux.
+                </div>
+                <div class="fact">
+                  <strong>Tourisme</strong>
+                  Lacs (Lugano, Maggiore), palmiers, ambiance méditerranéenne.
+                </div>
+                <div class="fact">
+                  <strong>Économie</strong>
+                  Services, finance, tourisme, pendularité vers le nord via le Gothard.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          Base historique inspirée de sources publiques sur les cantons suisses et l’histoire de la
+          Confédération. Tu peux enrichir ce site avec des images, des cartes interactives et des liens
+          vers les sites officiels de chaque canton.
+        </footer>
+      </main>
+    </div>
+  </header>
+</div>
+</body>
+</html>
